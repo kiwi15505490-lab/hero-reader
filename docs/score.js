@@ -1,0 +1,7 @@
+/* Word error rate (substitutions, deletions and insertions); empty audio is never a zero. */
+(function(root){
+const common={"i'm":"i am","im":"i am","you're":"you are","youre":"you are","they're":"they are","we're":"we are","i'll":"i will","i've":"i have","he'll":"he will","we'll":"we will","won't":"will not","can't":"cannot","don't":"do not","didn't":"did not","it's":"it is","that's":"that is","i'd":"i would","gonna":"going to","wanna":"want to","let's":"let us","lets":"let us","doesn't":"does not","doesnt":"does not","isn't":"is not","aren't":"are not","he's":"he is","you've":"you have","we've":"we have"};
+function words(t){return (t||'').toLowerCase().replace(/[’‘]/g,"'").replace(/\b100\s*(?:%|percent\b)/g,'one hundred percent').replace(/\bback[ -]up\b/g,'backup').replace(/\bred[ -]wing\b/g,'redwing').replace(/\bhains point\b/g,'haines point').replace(/\bcan not\b/g,'cannot').replace(/[a-z]+(?:'[a-z]+)*/g,w=>common[w]||w.replace(/'/g,'')).match(/[a-z0-9]+/g)||[]}
+function score(target,heard){let a=words(target),b=words(heard);if(!a.length||!b.length)return null;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(prev[j]+1,next[j-1]+1,prev[j-1]+Number(a[i-1]!==b[j-1]));prev=next}return Math.max(0,Math.round(100*(1-prev[b.length]/a.length)))}
+root.HeroScore={words,score};if(typeof module!=='undefined')module.exports=root.HeroScore;
+})(typeof window!=='undefined'?window:globalThis);
