@@ -1,5 +1,0 @@
-英语示范音轨｜72 页新版 · 三页试读
-
-第 04、11、23 页共 9 条对白，每条固定采用台词本所列角色的学习配音：山姆（am_michael）、华金（am_puck）、露丝（af_heart）。另有 9 条英文故事旁白，由独立叙述者音色 am_adam 在每条对白后介绍说话人；旁白不属于原台词，不作为评分目标。这些是为绘本生成的教学示范，不是电影演员原声。
-
-本地推理使用 Kokoro-82M v1.0，Apache-2.0，ONNX 版本 1939ad2a8e416c0acfeecc08a694d14ef25f2231，模型与预设音色表来自 https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX ，原模型见 https://huggingface.co/hexgrad/Kokoro-82M 。许可证见同目录 LICENSE-Apache-2.0.txt。模型仅用于制作清晰示范，无须在读者设备下载语音合成模型；运行时使用已制作好的 AAC 音轨。
