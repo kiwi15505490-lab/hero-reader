@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#faf8fe"><script>(function(){var p=new URLSearchParams(location.search).get('preview')==='landscape';var apply=function(){var wide=p||matchMedia('(orientation: landscape)').matches;document.documentElement.classList.toggle('wideLayout',wide);document.documentElement.classList.toggle('forceLandscape',p);};apply();addEventListener('resize',apply);addEventListener('orientationchange',apply);})();</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="英雄逐句绘本"><meta name="robots" content="noindex,nofollow"><link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="icon" href="assets/icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><title>英雄逐句绘本 · 完整72页</title></head>
+<body><main class="shell" aria-label="我的电影英语绘本">
+<div class="topbar"><div class="brandRow"><span class="brand" title="美国队长4：美丽新世界">美国队长4：美丽新世界</span><div class="modes" role="group" aria-label="阅读模式"><button id="modeListen" type="button" aria-pressed="false">听力</button><button id="modeRead" type="button" aria-pressed="true">阅读</button></div></div><nav id="pages" aria-label="绘本页码"></nav></div>
+<div class="spread"><figure id="bookFigure"><img id="art" alt="" width="2016" height="1152" decoding="async"><span id="listenBadge" hidden>听力播放中 · 点图片暂停</span></figure>
+<section class="script" aria-labelledby="readerTitle"><div class="sectionHead"><h1 id="readerTitle">原文台词</h1><div class="settings"><label><input id="slow" type="checkbox">慢速</label><label><input id="storyMode" type="checkbox" checked>故事旁白</label></div></div>
+<p class="hint">点台词听示范。点话筒开始读，再点一下结束。读后有星星，标红的词再练一练。</p>
+<div id="lines"></div><div class="pageTools"><button id="listenPage">听整页</button><button id="stopListen" hidden>停止示范</button><div id="pageTake"></div></div>
+<p id="speakState" class="hint" role="status"></p></section></div>
+<nav class="turn" aria-label="翻页"><button id="prev">上一页</button><button id="next">下一页</button></nav>
+<footer><details id="shareBook" hidden><summary>扫码打开</summary><canvas id="bookQR" aria-label="绘本首页二维码"></canvas><p><a id="saveBookQR" download="英雄跟读-扫码.png">保存二维码</a> · <a id="bookLink"></a></p></details></footer>
+<audio id="demoAudio" preload="none" playsinline hidden></audio><audio id="player" preload="none" playsinline hidden></audio></main>
+<script src="pages.js"></script><script src="score.js"></script><script src="voice.js"></script><script src="cast.js"></script><script src="narration.js"></script><script src="dialogue.js"></script><script src="app.js"></script><script src="assets/vendor/book-qr.js"></script><script src="share-book.js"></script></body></html>
